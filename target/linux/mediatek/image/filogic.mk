@@ -431,6 +431,8 @@ define Device/airtel_aap4221zy
   IMAGE_SIZE := 465408k
   KERNEL_IN_UBI := 1
   IMAGE/sysupgrade.bin := sysupgrade-tar | append-metadata
+  IMAGES += factory.ubi
+  IMAGE/factory.ubi := append-ubi
 endef
 TARGET_DEVICES += airtel_aap4221zy
 
