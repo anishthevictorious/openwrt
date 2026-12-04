@@ -368,12 +368,12 @@
 
 			partition@580000 {
 				label = "ubi";
-				reg = <0x580000 0x1c680000>;
+				reg = <0x580000 0x1d880000>;
 			};
 
-			partition@1cc00000 {
+			partition@1de00000 {
 				label = "zyubi";
-				reg = <0x1cc00000 0x1400000>;
+				reg = <0x1de00000 0x200000>;
 			};
 		};
 	};

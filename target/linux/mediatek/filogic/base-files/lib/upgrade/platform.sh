@@ -107,7 +107,7 @@ xiaomi_initial_setup()
 }
 
 aap4221zy_fix_mtdparts() {
-	local want='nmbm0:1024k(bl2),512k(u-boot-env),2048k(factory),1792k(fip),256k(zloader),465408k(ubi),20480k(zyubi)'
+	local want='nmbm0:1024k(bl2),512k(u-boot-env),2048k(factory),1792k(fip),256k(zloader),483840k(ubi),2048k(zyubi)'
 	local cur="$(fw_printenv -n mtdparts 2>/dev/null)"
 
 	# do not write the env if it could not be read
@@ -133,7 +133,7 @@ aap4221zy_prepare_zyubi() {
 	vol="$(nand_find_volume "$ubidev" poeconf)"
 	[ "$vol" ] && return 0
 
-	ubimkvol /dev/$ubidev -N poeconf -s 1269760 -t static || return 1
+	ubimkvol /dev/$ubidev -N poeconf -s 253952 -t static || return 1
 	vol="$(nand_find_volume "$ubidev" poeconf)"
 	[ "$vol" ] || return 1
 
