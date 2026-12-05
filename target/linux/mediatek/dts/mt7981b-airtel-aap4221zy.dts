@@ -64,11 +64,14 @@
 			gpios = <&pio 6 GPIO_ACTIVE_LOW>;
 		};
 
-		led-wifi-blue {
+		led-wlan-blue {
 			color = <LED_COLOR_ID_BLUE>;
 			function = LED_FUNCTION_WLAN;
 			gpios = <&pio 7 GPIO_ACTIVE_LOW>;
 			linux,default-trigger = "network";
+			mode = "link";
+			label = "blue:led";
+			family = "wlan";
 		};
 
 		led_internet_amber: led-internet-amber {
