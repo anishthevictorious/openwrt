@@ -107,7 +107,7 @@ xiaomi_initial_setup()
 }
 
 aap4221zy_fix_mtdparts() {
-	local want='nmbm0:1024k(bl2),512k(u-boot-env),2048k(factory),1792k(fip),256k(zloader),483840k(ubi),2048k(zyubi)'
+	local want='nmbm0:1024k(bl2),512k(u-boot-env),2048k(factory),1792k(fip),256k(zloader),473600k(ubi),12288k(zyubi)'
 	local cur="$(fw_printenv -n mtdparts 2>/dev/null)"
 
 	# do not write the env if it could not be read
